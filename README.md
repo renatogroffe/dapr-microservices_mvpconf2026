@@ -30,3 +30,7 @@ Esta palestra foi realizada em conjunto com meu amigo **Bruno Brito (Microsoft M
 Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)**, ao **Milton Camara Gomes (Microsoft MVP)**, ao **Vinicius Moura (Microsoft MVP)** e ao **Carlos Machel (Microsoft MVP)**, que coordenaram comigo a **trilha Cloud & Developer** e nos deram todo o apoio para que palestrássemos nesta edição do **MVP Conference**.
 
 ---
+
+![Dapr Microservices 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+
+![Dapr Microservices 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
