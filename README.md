@@ -19,7 +19,7 @@ Data: **26/09/2026 (sábado)**
 
 Tecnologias e tópicos abordados: **Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
-Total de participantes: **9 pessoas (estimativa)** 
+Total de participantes: **9 pessoas** 
 
 Site do evento: **https://www.mvpconf.com.br/conf/br/2026**
 
