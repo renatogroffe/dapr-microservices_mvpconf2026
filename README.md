@@ -23,13 +23,10 @@ Total de participantes: **?? pessoas (estimativa)**
 
 Site do evento: **https://www.mvpconf.com.br/conf/br/2026**
 
-Local: **PRO MAGNO Centro de Eventos - Avenida Professora Ida Kolb, 513 - Jardim das Laranjeiras - São Paulo-SP - CEP: 02518-000**
+Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, São Paulo - SP**
 
 Esta palestra foi realizada em conjunto com meu amigo **Bruno Brito (Microsoft MVP, Docker Captain)**.
 
-Diego Matos (Microsoft MVP)
-Milton Camara Gomes (Microsoft MVP)
-
-Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana Costa**, ao **Sandro Giacomozzi** e ao **Vinicius Clímaco (Microsoft MVP)**, que coordenaram a **trilha de APIs e Microservices** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
+Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)**, ao **Milton Camara Gomes (Microsoft MVP)**, ao **Vinicius Moura (Microsoft MVP)** e ao **Carlos Machel (Microsoft MVP)**, que coordenaram comigo a **trilha de APIs e Microservices** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
 
 ---
