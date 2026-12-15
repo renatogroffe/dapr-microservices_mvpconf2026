@@ -31,6 +31,12 @@ Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)**, ao **Milton C
 
 ---
 
-![Dapr Microservices 1](img/14-dapr-microservices/dapr-microservices-01.jpeg)
+![Dapr Microservices 1](img/dapr-microservices-01.jpeg)
 
-![Dapr Microservices 2](img/14-dapr-microservices/dapr-microservices-02.jpeg)
+![Dapr Microservices 2](img/dapr-microservices-02.jpeg)
+
+![Dapr Microservices 3](img/dapr-microservices-06.jpeg)
+
+![Dapr Microservices 4](img/dapr-microservices-07.jpeg)
+
+![Dapr Microservices 5](img/dapr-microservices-08.jpeg)
