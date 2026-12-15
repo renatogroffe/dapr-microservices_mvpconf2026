@@ -27,6 +27,8 @@ Local: **UNIP Campus Paraíso/Vergueiro - Rua Vergueiro, 1211 - Aclimação, Sã
 
 Esta palestra foi realizada em conjunto com meu amigo **Bruno Brito (Microsoft MVP, Docker Captain)**.
 
+Para acessar todas as fotos desta apresentação clique neste [**link**](img/).
+
 Deixo aqui meus agradecimentos ao **Diego Matos (Microsoft MVP)**, ao **Milton Camara Gomes (Microsoft MVP)**, ao **Vinicius Moura (Microsoft MVP)** e ao **Carlos Machel (Microsoft MVP)**, que coordenaram comigo a **trilha Cloud & Developer** e nos deram todo o apoio para que palestrássemos nesta edição do **MVP Conference**.
 
 ---
